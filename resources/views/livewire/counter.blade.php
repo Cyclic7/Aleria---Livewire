@@ -1,7 +1,10 @@
+
 <div class="flex items-center justify-center space-x-4">
-    <b class="p-4 bg-gray-300 hover:bg-gray-600" wire:click="increment"> + </b>
-    <p class="text-teal-300 text-4xl font-bold hover:text-white hover:underline"> {{  $count }} </p>
     <b class="p-4 bg-gray-300 hover:bg-gray-600" wire:click="decrement"> - </b>
+    <p class="text-black-300 text-4xl font-bold hover:text-red hover:underline"> {{  $count }} </p>
+    <b class="p-4 bg-gray-300 hover:bg-gray-600" wire:click="increment"> + </b>
+
+
 </div>
 
 {{-- <div class="flex items-center justify-center space-x-6 p-6 bg-gray-900 rounded-xl shadow-lg">
